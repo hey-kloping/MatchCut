@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "matchcut",
+  "version": "1.0.0",
+  "description": "Match a movement across two shots, cut independent layers to the beat and finish a vertical or landscape film in 4K.",
+  "author": {
+    "name": "hey-kloping",
+    "url": "https://github.com/hey-kloping"
+  },
+  "homepage": "https://github.com/hey-kloping/MatchCut",
+  "repository": "https://github.com/hey-kloping/MatchCut",
+  "license": "MIT",
+  "keywords": [
+    "video-editing",
+    "match-cut",
+    "montage",
+    "segmentation",
+    "super-resolution",
+    "ffmpeg"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MatchCut",
+        "shortDescription": "Cut from live action into a beat-synced montage.",
+        "longDescription": "Match a movement across two shots, cut independent layers to the beat and finish a vertical or landscape film in 4K.",
+        "developerName": "hey-kloping",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/hey-kloping/MatchCut",
+        "defaultPrompt": [
+          "Match my landing to the next shot. Show me a three-second preview.",
+          "Keep the climber at normal speed and change the background on the offbeats.",
+          "Upscale my approved edits to 4K and verify the audio."
+        ],
+        "brandColor": "#C2FF41",
+        "composerIcon": "./docs/brand/mark.png",
+        "logo": "./docs/brand/mark.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MatchCut"
+  short_description: "Match action across shots and cut independent layers to music"
+  default_prompt: "Use $matchcut to carry my movement into a second shot. Keep the action at real speed, change the background on the offbeats and end on a complete phrase."

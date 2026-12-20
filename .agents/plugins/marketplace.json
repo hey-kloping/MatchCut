@@ -1,0 +1,20 @@
+{
+  "name": "matchcut",
+  "interface": {
+    "displayName": "MatchCut"
+  },
+  "plugins": [
+    {
+      "name": "matchcut",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

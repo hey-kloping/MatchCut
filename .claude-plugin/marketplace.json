@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "matchcut",
+  "owner": {
+    "name": "hey-kloping",
+    "url": "https://github.com/hey-kloping"
+  },
+  "description": "Match a movement across two shots, cut independent layers to the beat and finish a vertical or landscape film in 4K.",
+  "plugins": [
+    {
+      "name": "matchcut",
+      "source": "./",
+      "description": "Match a movement across two shots, cut independent layers to the beat and finish a vertical or landscape film in 4K."
+    }
+  ]
+}

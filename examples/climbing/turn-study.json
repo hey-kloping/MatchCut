@@ -1,0 +1,10 @@
+{
+  "size": [540, 960],
+  "fps": "48000/1001",
+  "shots": [
+    {"file": "02-turn.mp4", "start": 0, "frames": 208, "label": "Shoulder turn"}
+  ],
+  "audio": [
+    {"file": "02.wav", "start": 0, "at": 0, "frames": 208}
+  ]
+}

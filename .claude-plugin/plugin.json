@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "matchcut",
+  "version": "1.0.0",
+  "description": "Match a movement across two shots, cut independent layers to the beat and finish a vertical or landscape film in 4K.",
+  "author": {
+    "name": "hey-kloping",
+    "url": "https://github.com/hey-kloping"
+  },
+  "homepage": "https://github.com/hey-kloping/MatchCut",
+  "repository": "https://github.com/hey-kloping/MatchCut",
+  "license": "MIT",
+  "keywords": [
+    "video-editing",
+    "match-cut",
+    "montage",
+    "segmentation",
+    "super-resolution",
+    "ffmpeg"
+  ]
+}
